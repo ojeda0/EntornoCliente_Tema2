@@ -1,0 +1,30 @@
+{
+    "alumno": {
+        "dni": "156J",
+        "nombre": "Paco",
+        "apellidos": "Lopez",
+        "fecha_nac": "2000-01-01",
+        "direccion": {
+            "id": 1,
+            "cod_postal": "41500",
+            "ciudad": "Sevilla",
+            "municipio": "Mairena del Alcor",
+            "provincia": "Sevilla"
+        }
+    },
+    "asignatura": {
+        "nombre": "PROG",
+        "descripcion": "Aprende a programar",
+        "num_horas": 192,
+        "profesor": {
+            "dni": "789B",
+            "nombre": "Vladi",
+            "apellidos": "Rico",
+            "telefono": "600111111",
+            "salarioBruto": 1300.5
+        }
+    },
+    "nota_trim1": 5,
+    "nota_trim2": 8,
+    "nota_trim3": 9.4
+}
